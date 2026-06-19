@@ -1,0 +1,5 @@
+- [User Profile](user_zach.md) — Zach, 15yo web design entrepreneur from Manly, Sydney
+- [Business Model](project_business.md) — $30/mo web rebuild-and-sell targeting restaurants with weak sites
+- [Town SEO Audit Pipeline](project_seo_pipeline.md) — Automated pipeline to find rework targets in any town
+- [Unique Branding Per Client](feedback_unique_branding.md) — Never reuse same palette; derive colours from client's actual brand
+- [Unique Layouts Per Client](feedback_layout_diversity.md) — Never reuse same section order, hero style, or layout patterns
